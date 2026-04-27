@@ -33,6 +33,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Documentation
 
+- `README.md` — Quick Start + 9 엔드포인트 + 제약 + 라이선스 섹션
+- `LICENSE` — MIT
 - `SRS.md` (요구사항 명세, Phase 1)
 - `docs/design.md` (Phase 0 office-hours 결과)
 - `docs/superpowers/specs/2026-04-27-kanban-design.md` (brainstorming spec)

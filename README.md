@@ -57,3 +57,11 @@ python -m pytest -v
 - 인증 추가 금지 (사내망 한정)
 - `--workers 1`만 허용 (메모리 분기 방지)
 - 카드는 같은 보드 내에서만 이동 (CrossBoardMove 400)
+
+## License
+
+[MIT](LICENSE)
+
+## Build
+
+gstack + superpowers 풀 하네스 워크플로우로 30분 시연 빌드 (Phase 0~4 완주). 자세한 흐름은 [TODO.md](TODO.md) 참조.
