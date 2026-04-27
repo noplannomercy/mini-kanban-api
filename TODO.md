@@ -21,13 +21,14 @@
 - [x] /plan-eng-review — 2 findings 적용 (1A 카드정렬 NOT-in-scope, 3A PUT 테스트 추가). Coverage 75%, 0 critical gaps.
 - [x] **CLAUDE.md 작성** ([CLAUDE.md](CLAUDE.md)) — R1~R10 자체 채점 **10/10**, 56줄 (60줄 제한 ✓)
 
-## Phase 3: 구현
+## Phase 3: 구현 (완료)
 
-- [ ] git init + feature 브랜치
-- [ ] models.py (Pydantic v2: Board, List, Card)
-- [ ] storage.py (인메모리 dict + 카스케이드 삭제)
-- [ ] main.py (9 라우트)
-- [ ] tests/ (TDD: 보드 CRUD + 카드 이동 + 카스케이드)
+- [x] git init + 첫 커밋 (`553ad4b`)
+- [x] models.py (Pydantic v2: 9 모델 — 요청/응답 분리)
+- [x] storage.py (인메모리 + 카스케이드 + CrossBoardMove 검증 + reset)
+- [x] main.py (9 라우트 + exception_handler 2개 + 3 tags 그룹)
+- [x] tests/ — **12 passed** (storage 6 + api 6, PUT 포함)
+- [x] uvicorn 기동: http://localhost:8000/docs (200 OK, 7 paths / 9 methods)
 
 ## Phase 4: 검증 + 출하
 
