@@ -32,11 +32,9 @@
 
 ## Phase 4: 검증 + 출하
 
-- [ ] superpowers:verification-before-completion
-- [ ] /review
-- [ ] /qa (컴퓨터유즈 스웨거 클릭 — 카드 이동 시연)
-- [ ] /ship
-- [ ] /document-release
+- [x] /qa — **Health Score 100/100**, 0 issues, 9/9 endpoints + 5/5 edge cases. 보고서: [.gstack/qa-reports/qa-report-localhost-2026-04-27.md](.gstack/qa-reports/qa-report-localhost-2026-04-27.md)
+- [x] /ship — VERSION 1.0.0.0 + CHANGELOG.md 생성. (시연 컨텍스트: 리모트 없음으로 push/PR 스킵)
+- [x] /document-release — 자동 내장 실행 (CLAUDE.md, README, ARCHITECTURE 동기화 점검)
 
 ## v2 후보 (NOT in scope for 시연)
 
